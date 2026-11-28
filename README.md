@@ -1,5 +1,7 @@
 # Mi proyecto web | Fundamentos de Git
 
+[![Comprobaciones automáticas](https://github.com/notsauz/mi-proyecto-web/actions/workflows/checks.yml/badge.svg?branch=master)](https://github.com/notsauz/mi-proyecto-web/actions/workflows/checks.yml)
+
 Proyecto de práctica de HTML, CSS y JavaScript centrado en el control de versiones con Git y la organización básica de una página web.
 
 ## Tecnologías
