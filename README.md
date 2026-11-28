@@ -1,35 +1,35 @@
-# Mi Proyecto Web
+# Mi proyecto web | Fundamentos de Git
 
-## Descripción
-Proyecto web simple para practica de Git
+Proyecto de práctica de HTML, CSS y JavaScript centrado en el control de versiones con Git y la organización básica de una página web.
 
 ## Tecnologías
-- HTML
-- CSS  
-- JavaScript
-- Git
 
-## Instalación
-1. Clona el repo: `git clone URL`
-2. Abre index.html en tu navegador
+HTML5 · CSS · JavaScript · Git
 
-## Despliegue
-### Servidor local (XAMPP)
-- Copiar carpeta en htdocs
-- Acceder vía localhost/mi-proyecto-web
+## Ejecutar
 
-### Hosting
-- Subir archivos por FTP
-- Configurar dominio
+```bash
+git clone https://github.com/notsauz/mi-proyecto-web.git
+cd mi-proyecto-web
+```
+
+Abre `index.html` en el navegador. No necesita dependencias ni compilación. También puedes servir la carpeta mediante Apache o un servidor de archivos estáticos.
 
 ## Estructura
 
+```text
+index.html       Página principal
+css/styles.css   Estilos
+js/script.js     Interactividad
+README.md        Documentación
 ```
-mi-proyecto-web/
-├── css/
-│ └── styles.css
-├── js/
-│ └── script.js
-├── index.html
-└── README.md
-```
+
+## Objetivos
+
+- Separar contenido, presentación y comportamiento.
+- Practicar commits, ramas y cambios incrementales.
+- Familiarizarse con el flujo de trabajo de un repositorio web.
+
+Proyecto introductorio de aprendizaje, no una aplicación de producción.
+
+**Autor:** [notsauz](https://github.com/notsauz).
